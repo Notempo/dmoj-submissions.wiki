@@ -14,7 +14,7 @@ now main python and c++
 
 forced to use java in school
 
-#Milestones:
+# Milestones:
 
 Learned C++ - June 2nd 2022 (For speed)
 
